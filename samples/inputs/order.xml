@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<order id="ORD-2026-100" currency="EUR">
+  <item sku="SDK-01" qty="2" price="990.00"/>
+</order>
